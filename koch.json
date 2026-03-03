@@ -1,0 +1,14 @@
+{
+  "name": "Koch Curve",
+  "axiom": "F",
+  "rules": {
+    "F": "F+F-F-F+F"
+  },
+  "stepLength": 5.0,
+  "angleIncrement": 90.0,
+  "iterations": 3,
+  "allLetterForward": true,
+  "symbolColors": {
+    "F": "blue"
+  }
+}

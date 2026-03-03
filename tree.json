@@ -1,0 +1,16 @@
+{
+  "name": "Fractal Tree",
+  "axiom": "F",
+  "rules": {
+    "F": "FF-[-F+F+F]+[+F-F-F]"
+  },
+  "stepLength": 5.0,
+  "angleIncrement": 25.0,
+  "iterations": 4,
+  "allLetterForward": true,
+  "symbolColors": {
+    "F": "green",
+    "+": "brown",
+    "-": "brown"
+  }
+}
